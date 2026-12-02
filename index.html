@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NUTRIVA | Personalized Nutrition & Premium Meal Plans</title>
+<meta name="description" content="Premium personalized meals designed around your nutrition goals, lifestyle, and everyday routine. Portfolio concept.">
+<meta name="theme-color" content="#14251C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="NUTRIVA | Nourish Your Potential">
+<meta property="og:description" content="Premium personalized meals designed around your nutrition goals, lifestyle, and everyday routine.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#14251C;--sage:#718B68;--bg:#F4F5EF;--ink:#171A18;--line:#E6E9E3;--olive:#A8B49C;--w:#fff;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+[hidden]{display:none!important}
+a{color:inherit}img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--fg);color:#fff;padding:8px 14px;z-index:99;border-radius:6px}.skip:focus{left:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:104px 0}.sec{padding-top:104px;padding-bottom:104px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:700}
+h1{font-size:clamp(36px,5.2vw,64px);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(28px,3.6vw,44px);max-width:20ch}
+h3{font-size:21px;font-weight:700}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#4d6646;margin-bottom:18px}
+.dark .eyebrow,.hero-art .eyebrow{color:var(--olive)}
+.lead{font-size:17px;max-width:56ch;margin-top:20px;color:#3b413d}
+.head{margin-bottom:56px}.head p{margin-top:18px;max-width:58ch;color:#3b413d}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 14.5px Manrope,sans-serif;padding:15px 26px;border-radius:7px;border:1.5px solid var(--fg);text-decoration:none;cursor:pointer;transition:background .2s,color .2s,transform .2s;min-height:48px}
+.btn-p{background:var(--fg);color:var(--bg)}.btn-p:hover{background:#1f3a2b}
+.btn-s{background:transparent;color:var(--fg)}.btn-s:hover{background:var(--fg);color:var(--bg)}
+.dark .btn-p{background:var(--bg);color:var(--fg);border-color:var(--bg)}.dark .btn-p:hover{background:#fff}
+.dark .btn-s{color:var(--bg);border-color:var(--olive)}.dark .btn-s:hover{background:var(--bg);color:var(--fg)}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.dark{background:var(--fg);color:var(--bg)}.dark .lead,.dark .head p{color:#cfd7c8}
+.alt{background:#EBEDE5}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;transition:background .25s,border-color .25s;border-bottom:1px solid transparent}
+header.sc{background:rgba(244,245,239,.96);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{display:block;line-height:0;text-decoration:none;color:var(--fg)}.lg{--h:20px;display:block;height:var(--h);width:calc(var(--h)*7.7689);fill:currentColor}
+.nav ul{display:flex;gap:30px;list-style:none;padding:0}
+.nav ul a{text-decoration:none;font-size:14.5px;font-weight:600;padding:8px 0;border-bottom:2px solid transparent}
+.nav ul a:hover,.nav ul a[aria-current]{border-color:var(--sage)}
+.nav .btn{padding:11px 20px;min-height:42px}
+#mb{display:none;background:none;border:1.5px solid var(--fg);border-radius:7px;width:46px;height:46px;cursor:pointer;color:var(--fg)}
+@media(max-width:900px){#mb{display:grid;place-items:center}.nav .btn{display:none}.nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--line)}.nav ul.open{display:flex}.nav ul a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid var(--line)}.nav ul li.m{display:block!important}section{padding:68px 0}.sec{padding-top:68px;padding-bottom:68px}}
+.nav ul li.m{display:none}
+/* hero */
+.hero{padding:40px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-art{position:relative;border-radius:12px;overflow:hidden}
+.chip{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(244,245,239,.96);color:var(--ink);border-radius:9px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}
+.chip small{display:block;color:#566058;font-size:12px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-art{order:-1}.hero{padding-top:12px}.row .btn{flex:1 1 100%}}
+/* grids */
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:var(--w);border:1px solid var(--line);border-radius:12px;padding:28px}
+.card h3{margin-bottom:10px}.card p{color:#3b413d;font-size:15px}
+.ico{width:30px;height:30px;stroke:var(--sage);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-bottom:56px}
+.intro p+p{margin-top:14px}.intro div p{color:#3b413d}
+@media(max-width:900px){.intro{grid-template-columns:1fr;gap:24px}}
+.goal{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.goal .b,.meal .b{padding:24px 26px 28px;display:flex;flex-direction:column;gap:8px;flex:1}
+.goal .tag{font-weight:700;color:var(--fg)}
+.lnk{margin-top:auto;padding-top:12px;font-weight:700;font-size:14.5px;color:var(--fg);text-decoration:none;border-bottom:2px solid var(--sage);align-self:flex-start;padding-bottom:2px}
+.meal{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.meal .nut{display:flex;gap:16px;font-weight:700;font-size:14px;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+.meal .nut span{font-weight:500;color:#566058}
+.meal button{margin-top:6px}
+.note{font-size:13px;color:#566058;margin-top:28px;max-width:70ch}.dark .note{color:#b9c4b1}
+.cta-c{margin-top:40px}
+/* expertise */
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.exp ul{list-style:none;padding:0;margin-top:28px;display:grid;gap:18px}
+.exp li{border-top:1px solid #2f4538;padding-top:14px}.exp li b{display:block}.exp li span{color:#cfd7c8;font-size:15px}
+.macro{background:#1d3327;border-radius:12px;padding:32px}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:14px 0}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px}
+@media(max-width:900px){.exp{grid-template-columns:1fr;gap:36px}}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1.5px solid var(--fg)}
+.step{padding:28px 28px 8px 0}.step .n{font-weight:800;font-size:13px;color:var(--sage);display:block;margin-bottom:14px}
+.step h3{font-size:19px;margin-bottom:8px}.step p{font-size:15px;color:#3b413d}
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:920px}
+.plan{display:flex;flex-direction:column;gap:14px}
+.plan.rec{border:2px solid var(--fg)}
+.badge{align-self:flex-start;font-size:12px;font-weight:700;background:var(--line);padding:4px 10px;border-radius:5px}
+.plan ul{list-style:none;padding:0;display:grid;gap:9px;font-size:15px}
+.plan li::before{content:"✓";color:var(--sage);font-weight:800;margin-right:10px}
+.price{font-size:30px;font-weight:800;letter-spacing:-.02em}.price small{font-size:13px;font-weight:500;color:#566058;letter-spacing:0}
+.plan .btn{margin-top:auto}
+/* faq */
+.faq{max-width:820px;border-top:1px solid var(--line)}
+.faq h3{font-size:inherit;font-weight:inherit}
+.q{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;gap:20px;width:100%;padding:22px 0;font:600 17px/1.4 Manrope,sans-serif;cursor:pointer;border-bottom:1px solid var(--line)}
+.q:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+.q::after{content:"+";font-size:24px;line-height:1;color:var(--sage);transition:transform .2s}
+.q[aria-expanded=true]::after{transform:rotate(45deg)}
+.ans{padding:4px 0 24px;max-width:64ch;color:#3b413d;font-size:15.5px;border-bottom:1px solid var(--line)}
+.ans p+p{margin-top:10px}
+/* final + footer */
+.final{text-align:left}.final h2{max-width:22ch}
+footer{background:var(--ink);color:#d5dacf;padding:72px 0 32px;font-size:14.5px}
+.fg{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:40px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);margin-bottom:14px}
+footer ul{list-style:none;padding:0;display:grid;gap:9px}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+footer .logo{color:#fff;margin-bottom:14px}footer .lg{--h:24px}
+.fine{border-top:1px solid #2c322d;margin-top:48px;padding-top:24px;font-size:13px;color:#9aa398;display:grid;gap:8px}
+@media(max-width:900px){.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}}
+/* page header */
+.ph{padding-top:72px;padding-bottom:40px}.ph p{margin-top:18px;max-width:58ch;color:#3b413d}
+@media(max-width:900px){.ph{padding-top:40px;padding-bottom:24px}}
+/* menu */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+.fl{font:600 14px Manrope,sans-serif;padding:10px 18px;border-radius:7px;border:1.5px solid var(--line);background:var(--w);cursor:pointer;min-height:44px}
+.fl[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+dialog{border:0;border-radius:12px;padding:0;max-width:760px;width:calc(100% - 32px);background:var(--bg);color:var(--ink);max-height:90vh;overflow:auto}
+dialog::backdrop{background:rgba(20,37,28,.6)}
+.dg{display:grid;grid-template-columns:1fr 1fr}
+.dg .t{padding:32px;display:grid;gap:14px;align-content:start}
+.x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);font-size:22px;cursor:pointer}
+.tbl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}.tbl div{background:var(--w);border:1px solid var(--line);border-radius:8px;padding:10px 4px;font-weight:700}.tbl span{display:block;font-size:11px;font-weight:500;color:#566058}
+@media(max-width:700px){.dg{grid-template-columns:1fr}}
+/* forms + configurator */
+.bpw>#bp{max-width:760px}
+.prog{display:flex;gap:6px;list-style:none;padding:0;margin:0 0 12px}
+.prog li{flex:1}.prog button{all:unset;display:block;width:100%;cursor:pointer;text-align:center;font-size:12px;font-weight:600;color:#566058;border-top:4px solid var(--line);padding-top:8px}
+.prog button:disabled{cursor:default}.prog .done button{border-color:var(--sage);color:var(--ink)}.prog .cur button{border-color:var(--fg);color:var(--fg);font-weight:800}
+.prog button:focus-visible{outline:3px solid var(--sage)}
+.stp{font-size:13px;color:#566058;margin-bottom:28px}
+.opts{display:grid;gap:12px;margin:24px 0}
+.opt{position:relative;display:block;background:var(--w);border:1.5px solid var(--line);border-radius:10px;padding:18px 20px;cursor:pointer}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opt b{display:block}.opt small{display:block;color:#566058;font-size:13.5px}
+.opt:has(input:checked){border-color:var(--fg);box-shadow:inset 0 0 0 1px var(--fg)}
+.opt:has(input:checked) b::after{content:" ✓";color:var(--sage)}
+.opt:has(input:focus-visible){outline:3px solid var(--sage);outline-offset:2px}
+.f{display:grid;gap:6px;margin-bottom:18px}.f label{font-weight:600;font-size:14.5px}.f small{color:#566058;font-size:13px}
+input[type=text],input[type=email],select,textarea{font:500 16px Manrope,sans-serif;padding:13px 14px;border:1.5px solid #c9cfc3;border-radius:8px;background:var(--w);color:var(--ink);width:100%;min-height:48px}
+textarea{min-height:130px;resize:vertical}
+.err{color:#9b2c1d;font-weight:600;font-size:14.5px;margin:10px 0}
+.err::before{content:"Please check: ";font-weight:800}
+.warn{background:#E6E9E3;border-left:4px solid var(--fg);padding:14px 16px;border-radius:6px;font-size:14px;margin:6px 0 18px}
+.nv{display:flex;justify-content:space-between;gap:12px;margin-top:28px}
+.sum{display:grid;gap:0;margin:24px 0}
+.sum div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sum dt{color:#566058}.sum dd{font-weight:600;text-align:right}
+.sum button{all:unset;cursor:pointer;color:var(--fg);text-decoration:underline;font-size:13px;margin-left:10px}
+.rec2{background:var(--fg);color:var(--bg);border-radius:12px;padding:26px;margin:24px 0}.rec2 p{color:#cfd7c8;font-size:14px;margin-top:8px}
+.rec2 ul{margin:12px 0 0 18px}
+.ok{text-align:left}.ok .ref{font-weight:700;margin:16px 0}
+.cgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px}.cgrid dl div{padding:14px 0;border-bottom:1px solid var(--line)}.cgrid dt{font-weight:700}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr;gap:32px}}
+.legal p{max-width:70ch;margin-top:16px;color:#3b413d}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* ===== Restyle: dark athletic-luxury direction, same NUTRIVA palette ===== */
+:root{--line:rgba(168,180,156,.22);--w:rgba(244,245,239,.05);--c0:#171A18;--c1:#14251C;--c2:#1B3326;--t2:rgba(244,245,239,.76);--t3:rgba(244,245,239,.62);color-scheme:dark}
+html,body,body::before{background:var(--c0)}
+body{color:var(--bg)}
+:focus-visible{outline-color:var(--olive)}
+header.sc{background:rgba(23,26,24,.94)}
+.logo{color:#fff}
+#mb{color:#fff;border-color:rgba(244,245,239,.4)}
+.nav ul a:hover,.nav ul a[aria-current]{border-color:var(--olive)}
+@media(max-width:900px){.nav ul{background:var(--c0)}}
+.btn{border-color:rgba(244,245,239,.4);border-radius:5px}
+.btn-p{background:var(--bg);color:var(--fg);border-color:var(--bg)}
+.btn-p:hover{background:var(--olive);border-color:var(--olive)}
+.btn-s{color:var(--bg)}.btn-s:hover{background:var(--bg);color:var(--fg)}
+.eyebrow,.dark .eyebrow{color:var(--olive)}
+h1{font-size:clamp(40px,6.2vw,84px);line-height:1.02}
+h2{font-size:clamp(30px,4.2vw,56px);max-width:none;line-height:1.08}
+.head{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 64px;align-items:end;border-top:1px solid var(--line);padding-top:26px}
+.head .eyebrow{grid-column:1/-1;margin:0}.head h2{max-width:16ch}.head p{margin:0}
+@media(max-width:900px){.head{grid-template-columns:1fr;gap:16px}}
+.lead,.head p,.card p,.step p,.ans,.legal p,.ph p,.intro div p,.dark .lead,.dark .head p{color:var(--t2)}
+.note,.price small,.tbl span,.stp,.f small,.prog button,.opt small,.sum dt,.dark .note,.meal .nut span{color:var(--t3)}
+.alt{background:var(--c1)}.dark{background:var(--c2)}
+.card{background:var(--w);border-color:var(--line);border-radius:6px}
+.ico{stroke:var(--olive)}.step .n{color:var(--olive)}
+.goal .tag,.lnk{color:var(--bg)}.lnk{border-color:var(--olive)}
+.badge{background:var(--olive);color:var(--fg)}
+.plan.rec{border:1.5px solid var(--olive)}.plan li::before{color:var(--olive)}
+.steps{border-color:var(--olive)}.q::after{color:var(--olive)}
+.fl{color:var(--bg);border-color:rgba(244,245,239,.3);border-radius:5px}
+.fl[aria-pressed=true]{background:var(--olive);color:var(--fg);border-color:var(--olive)}
+.prog .done button{color:var(--bg)}.prog .cur button{color:var(--bg);border-color:var(--olive)}
+.opt{border-color:rgba(244,245,239,.28);border-radius:6px}
+.opt:has(input:checked){border-color:var(--olive);box-shadow:inset 0 0 0 1px var(--olive);background:rgba(168,180,156,.12)}
+.opt:has(input:checked) b::after{color:var(--olive)}
+input[type=text],input[type=email],select,textarea{background:rgba(244,245,239,.06);color:var(--bg);border-color:rgba(244,245,239,.3);border-radius:6px}
+select option{background:var(--c2);color:var(--bg)}
+.err{color:#f2a597}
+.warn{background:rgba(168,180,156,.12);border-left-color:var(--olive)}
+.sum button{color:var(--olive)}
+.rec2{border:1px solid var(--line)}
+.macro{background:var(--c0);border:1px solid var(--line)}
+dialog{background:var(--c1);color:var(--bg);border:1px solid var(--line)}
+.x{background:var(--c1);color:var(--bg);border:1px solid var(--line)}
+.chip,.hero-art,.goal,.meal{border-radius:6px}
+footer{background:var(--c0);border-top:1px solid var(--line)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid var(--line)}
+.strip span{padding:18px 20px 0 0;font-size:13.5px;font-weight:600;color:var(--t2)}
+.strip span::before{content:"";display:inline-block;width:7px;height:7px;background:var(--olive);margin-right:10px;border-radius:50%}
+@media(max-width:900px){.strip{grid-template-columns:1fr 1fr;margin-top:40px}}
+.fr{position:relative;overflow:hidden;width:100%;background:var(--c1)}
+.fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero-art{background:none}.hero-art .fr{border-radius:6px}
+.g4.top{align-items:stretch}
+.band{max-width:760px;margin:0 auto 32px}.band .fr{border-radius:6px}.band figcaption{font-size:13px;color:var(--t3);margin-top:10px}
+.macro .fr{border-radius:6px;margin-bottom:14px}
+.macro .fr+.fr{max-width:464px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}.gal .fr{border-radius:6px}@media(max-width:760px){.gal{grid-template-columns:1fr 1fr}}
+.dg .fr{align-self:center}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .8s cubic-bezier(.22,.7,.2,1),transform .8s cubic-bezier(.22,.7,.2,1);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+.hl{opacity:.26;transition:opacity .45s ease}
+.hl.lit{opacity:1;transition-delay:calc(var(--i,0)*50ms)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hl{opacity:1}}
+.cf{--w:58%;position:relative;height:0;padding-top:72%;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.cf.drag{cursor:grabbing}
+.cf-s{position:absolute;top:50%;left:calc((100% - var(--w))/2);width:var(--w);margin:0;border-radius:8px;overflow:hidden;background:var(--c1);box-shadow:0 18px 40px rgba(0,0,0,.45);transform:translate(0,-50%);will-change:transform,opacity}
+.cf img{pointer-events:none;-webkit-user-drag:none}
+#cfr:focus-visible{outline:3px solid var(--olive);outline-offset:2px}
+@media(min-width:901px){.hero .wrap{grid-template-columns:.9fr 1.1fr}}
+@media(max-width:900px){.cf{--w:72%;padding-top:82%}}
+.wa{display:none}
+@media(max-width:1024px){
+.wa{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:520px;margin:0 auto;z-index:55;display:flex;align-items:center;gap:14px;min-height:62px;padding:12px 18px;border-radius:14px;background:rgba(37,211,102,.5);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px) brightness(.35);backdrop-filter:blur(10px) brightness(.35);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.5);box-shadow:0 10px 30px rgba(0,0,0,.4);transition:transform .35s ease,opacity .35s ease;animation:waIn .7s .8s backwards cubic-bezier(.22,.7,.2,1)}
+.wa svg{flex:none}.wa b{display:block;font-size:16px;line-height:1.25}.wa small{display:block;font-size:12.5px;opacity:.92}
+.wa .go{margin-left:auto;font-size:26px;line-height:1}
+.wa:active{transform:scale(.98)}.wa.hide{transform:translateY(140%);opacity:0;pointer-events:none}
+.wa:focus-visible{outline:3px solid #fff;outline-offset:3px}
+footer{padding-bottom:112px}}
+@keyframes waIn{from{opacity:0;transform:translateY(28px)}}
+@media(prefers-reduced-motion:reduce){.wa{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="nvp" fill-rule="evenodd" d="M857.2 127.8L857.5 128.5L892.8 128.8L893.8 128.2L905.5 106.5L913.0 91.2L927.8 64.8L928.8 62.2L930.8 59.2L933.8 53.2L934.0 52.0L934.8 51.2L936.8 47.0L938.5 44.5L938.8 43.2L939.8 42.2L939.8 41.2L940.8 40.0L940.8 39.2L941.5 38.8L943.0 41.2L943.0 42.2L944.0 43.2L944.0 44.2L945.0 45.2L945.0 46.0L945.8 46.8L948.0 51.5L948.8 52.2L950.0 55.2L951.0 56.5L951.0 57.2L952.0 58.2L952.0 59.2L952.8 60.0L953.0 61.2L954.0 62.2L954.0 63.0L954.8 63.8L955.0 65.0L956.0 66.0L957.0 68.5L960.0 73.5L960.0 74.2L961.0 75.2L961.0 76.0L961.8 76.8L962.0 78.0L963.0 79.2L963.0 80.0L965.0 83.0L968.0 89.0L968.0 89.8L969.0 91.0L972.0 97.2L972.8 98.0L973.0 99.2L974.0 100.5L974.0 101.2L975.0 102.2L975.0 103.2L977.0 106.0L977.0 106.8L978.0 108.0L978.0 108.8L979.0 110.0L979.0 110.8L980.0 112.0L982.2 117.0L985.0 121.8L985.0 122.5L986.8 125.2L988.0 128.2L992.5 128.8L1025.2 128.2L1019.8 117.0L1018.8 115.8L1018.8 115.0L1018.0 114.2L1017.8 113.0L1016.8 111.8L1016.8 111.0L1015.8 110.0L1015.8 109.2L1012.0 103.2L1011.8 102.0L1010.8 101.0L1010.8 100.2L1010.0 99.5L1005.8 91.0L1005.0 90.2L1004.8 89.0L1003.8 87.8L1003.8 87.0L1002.8 86.0L1002.8 85.0L1001.8 84.0L1001.8 83.2L1001.0 82.5L997.8 76.0L997.0 75.2L996.8 74.0L995.8 73.0L995.8 72.2L992.0 66.2L991.8 65.0L990.8 64.0L990.8 63.0L989.8 62.0L989.8 61.2L988.8 60.2L988.8 59.2L987.8 58.2L987.8 57.5L986.8 56.2L984.8 52.0L983.8 51.0L983.8 50.0L982.8 49.0L982.8 48.2L982.0 47.5L981.8 46.2L980.8 45.2L980.8 44.5L978.0 40.2L977.8 39.0L975.8 35.8L975.8 35.0L974.8 34.0L974.8 33.2L973.8 32.2L973.5 31.2L972.0 29.2L971.8 28.0L970.8 26.8L970.8 26.0L969.8 25.0L969.5 23.8L969.0 23.5L968.5 22.0L967.8 21.2L961.8 9.0L960.8 7.8L960.8 7.0L959.8 6.0L959.8 5.2L959.0 4.5L958.8 3.2L957.8 2.0L957.8 1.2L956.8 0.5L930.8 0.2L926.2 0.5L925.2 1.2L923.8 4.8L921.0 9.2L921.0 10.0L920.0 11.0L920.0 11.8L919.0 13.0L918.8 14.2L918.0 15.0L913.8 23.5L913.0 24.2L913.0 25.0L912.0 26.0L902.8 44.2L902.0 45.0L901.8 46.0L899.0 50.5L897.8 53.5L897.0 54.2L895.8 57.2L895.0 58.0L892.8 62.8L890.0 67.2L889.8 68.2L889.0 69.0L883.8 79.5L880.0 85.8L870.8 103.5L869.0 106.0L867.8 109.0L867.0 109.8L866.8 110.8L864.0 115.2L859.5 124.2ZM722.5 0.5L722.2 1.5L725.0 6.0L726.0 9.0L726.8 9.8L735.0 26.5L737.8 31.0L738.0 32.2L738.8 33.0L739.0 34.2L739.8 35.0L740.0 36.2L740.8 37.0L741.0 38.2L741.8 39.0L742.0 40.2L743.8 43.0L744.0 44.2L745.8 47.0L746.0 48.2L746.8 49.0L747.0 50.2L752.0 60.2L752.8 61.0L753.0 62.2L754.0 63.5L754.0 64.2L755.0 65.5L755.0 66.2L756.0 67.5L756.0 68.5L756.8 69.2L757.0 70.5L757.8 71.2L758.0 72.5L761.0 78.5L761.8 79.2L762.0 80.5L763.8 83.2L767.0 90.2L768.0 91.5L769.0 94.5L773.0 102.0L773.0 103.0L775.0 106.0L775.0 106.8L776.0 108.0L776.0 108.8L777.0 110.0L777.0 110.8L778.0 112.0L778.0 112.8L780.0 116.0L784.0 124.0L784.0 124.8L785.0 126.0L785.2 127.5L786.2 128.5L820.0 128.8L821.8 127.2L821.8 126.5L822.8 125.2L822.8 124.2L823.5 123.5L823.8 122.2L824.5 121.5L824.8 120.2L826.8 117.0L826.8 116.2L827.5 115.5L831.8 107.0L832.5 106.2L832.8 105.0L841.0 88.5L842.5 86.2L843.8 83.2L844.5 82.5L846.0 79.0L846.8 78.2L854.0 63.2L854.8 62.5L856.8 58.5L857.0 57.2L858.8 54.5L861.8 48.0L863.8 45.0L863.8 44.2L864.8 43.0L864.8 42.2L865.8 41.0L870.8 31.0L870.8 30.2L871.5 29.5L874.0 24.0L874.8 23.2L875.0 22.0L877.8 17.5L878.0 16.2L881.8 9.2L882.0 8.0L882.8 7.2L883.0 6.0L885.8 1.8L885.8 0.5L885.2 0.2L850.2 0.2L849.0 1.0L843.8 12.0L843.0 12.8L839.0 20.8L838.8 22.0L838.0 22.8L836.8 26.0L836.0 26.8L835.0 29.8L834.0 31.0L834.0 32.0L833.2 32.8L833.0 34.0L832.0 35.2L832.0 36.0L830.0 39.2L830.0 40.0L829.0 41.2L829.0 42.0L828.0 43.2L828.0 44.0L827.0 45.2L827.0 46.0L826.0 47.2L826.0 48.0L825.0 49.2L824.8 50.5L824.0 51.2L824.0 52.0L823.0 53.5L822.8 54.8L822.0 55.5L822.0 56.2L819.0 62.0L819.0 62.8L818.0 64.0L818.0 64.8L817.0 66.0L816.8 67.2L816.0 68.0L816.0 69.0L815.0 70.0L815.0 70.8L813.0 74.0L813.0 75.0L812.0 76.0L812.0 77.0L811.0 78.0L811.0 79.0L810.2 79.8L810.0 81.0L809.0 82.0L809.0 83.0L808.0 84.2L808.0 85.0L806.0 88.5L806.0 89.2L805.0 90.5L804.8 91.8L804.2 92.2L803.5 92.2L802.8 91.2L802.8 90.0L802.0 89.2L800.8 85.5L799.8 84.2L799.8 83.5L798.8 82.2L798.8 81.5L797.8 80.2L797.8 79.5L796.8 78.2L796.8 77.5L795.8 76.2L794.8 74.2L794.8 73.5L791.8 68.2L791.5 67.0L790.8 66.2L789.8 63.2L789.0 62.5L788.8 61.2L788.0 60.5L787.8 59.2L787.0 58.5L786.8 57.2L785.8 56.0L785.8 55.2L785.0 54.5L784.8 53.2L782.8 50.0L782.8 49.0L781.8 48.0L781.8 47.2L780.8 46.0L780.8 45.0L780.0 44.2L777.8 38.8L777.0 38.0L776.8 36.8L774.0 32.0L773.8 30.8L773.0 30.0L772.8 28.8L772.0 28.0L771.8 26.8L771.0 26.0L766.8 17.5L766.8 16.8L764.8 13.2L764.5 12.0L763.8 11.2L763.8 10.5L761.8 7.0L761.8 6.2L760.8 5.0L759.8 1.8L758.2 0.2ZM350.2 0.2L349.8 0.8L349.8 14.2L350.2 27.2L370.5 26.8L396.2 26.8L397.0 27.8L397.0 128.2L429.2 128.8L429.8 128.2L430.0 102.2L430.0 27.5L430.5 27.0L478.0 26.8L478.5 26.2L478.8 22.5L478.5 0.5ZM673.5 0.2L673.0 0.8L673.0 128.2L705.2 128.8L705.8 128.5L706.0 118.5L706.0 1.0L705.2 0.0ZM502.2 0.0L502.2 128.5L534.0 128.5L534.5 128.0L534.5 48.5L534.8 27.0L535.5 26.5L595.2 26.5L598.0 27.5L600.2 27.5L603.5 29.5L607.0 33.2L609.0 38.2L609.0 44.5L608.0 46.8L608.0 48.0L607.0 49.2L607.0 50.0L606.0 52.0L604.0 54.0L598.5 56.8L596.0 56.8L593.2 57.8L545.5 57.8L545.0 58.2L545.0 60.8L546.0 63.0L546.0 66.2L547.0 67.8L547.0 68.8L548.8 71.0L549.0 72.0L586.8 110.0L591.2 115.2L604.2 128.5L647.8 128.5L647.8 127.8L639.5 119.8L631.5 112.8L608.8 89.8L600.2 81.8L600.2 81.0L601.5 80.5L609.0 80.5L611.8 79.5L614.5 79.5L616.8 78.5L618.5 78.5L619.8 77.8L621.5 77.5L622.5 76.8L624.0 76.5L629.5 73.5L635.8 67.2L638.8 63.0L639.8 61.0L639.8 60.2L640.8 58.8L640.8 57.8L641.8 55.8L642.0 53.2L642.8 51.8L642.8 49.0L643.5 45.0L643.5 35.8L642.8 32.0L642.8 28.5L641.8 26.2L641.8 25.0L640.8 23.2L640.8 22.2L637.5 15.8L631.8 9.8L627.2 6.5L622.0 3.8L621.0 3.8L619.0 2.8L616.8 2.5L615.2 1.8L611.0 1.5L608.0 0.8L601.2 0.8L597.5 0.2L588.8 0.0ZM182.8 0.5L182.8 87.8L183.8 91.8L184.0 94.8L187.0 103.8L189.0 107.8L195.2 115.5L199.0 118.8L205.5 123.0L213.2 126.5L218.2 127.8L219.8 128.5L221.5 128.5L224.2 129.5L227.0 129.5L230.0 130.5L234.0 130.5L239.0 131.5L247.0 131.8L273.0 131.5L277.8 130.5L281.8 130.5L284.2 129.5L287.8 129.5L290.0 128.5L292.5 128.5L294.5 127.5L296.0 127.5L297.8 126.5L298.8 126.5L300.8 125.5L301.5 125.5L308.5 122.2L312.2 120.0L317.0 116.2L321.2 111.8L324.5 107.0L327.0 101.5L329.5 92.8L330.0 87.0L330.5 85.2L330.8 1.0L330.0 0.2L305.2 0.0L297.0 0.2L296.5 0.8L296.8 81.0L295.8 86.0L294.8 89.0L291.5 94.5L288.8 97.5L284.5 100.5L281.5 101.8L280.0 101.8L278.0 102.8L276.2 102.8L274.2 103.8L269.8 103.8L265.0 104.8L247.2 104.8L242.0 103.8L237.8 103.5L236.2 102.8L233.5 102.5L228.2 100.5L225.0 98.5L221.2 95.0L219.2 92.2L217.2 87.8L215.8 78.8L215.8 0.8L215.2 0.2L183.2 0.0ZM159.5 0.2L127.5 0.0L127.0 0.5L127.0 80.0L126.5 80.5L101.5 57.8L97.0 54.2L91.5 48.8L86.5 44.8L66.5 26.0L65.5 25.5L58.2 18.8L55.5 16.8L51.5 12.8L38.0 0.8L37.0 0.2L0.5 0.5L0.0 1.0L0.0 128.2L0.8 128.8L31.2 128.5L32.0 129.2L32.8 129.2L33.8 128.2L33.8 46.0L34.8 45.5L38.8 49.8L45.2 55.5L49.2 58.5L73.0 80.5L81.5 87.8L101.2 106.2L126.0 128.5L159.2 128.5L159.8 123.8Z"/></defs></svg>
+<noscript><p style="padding:24px;text-align:center">NUTRIVA membutuhkan JavaScript untuk menampilkan halaman ini.</p></noscript>
+<a class="skip" href="#main">Skip to content</a>
+<header id="hd"><div class="wrap nav">
+  <a class="logo" href="#home" aria-label="NUTRIVA, beranda"><svg class="lg" viewBox="0 0 1025.5 132.0" role="img" aria-label="NUTRIVA"><use href="#nvp"/></svg></a>
+  <ul id="nv">
+    <li><a href="#menu">Our Menu</a></li><li><a href="#plans">Nutrition Plans</a></li><li><a href="#how">How It Works</a></li><li><a href="#about">About Us</a></li><li class="m"><a href="#contact">Contact</a></li><li class="m"><a href="#build"><b>Build Your Plan</b></a></li>
+  </ul>
+  <a class="btn btn-p" href="#build">Build Your Plan</a>
+  <button id="mb" aria-expanded="false" aria-controls="nv" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<div id="main" tabindex="-1">
+<main class="view" id="v-home"></main>
+<main class="view" id="v-menu" hidden></main>
+<main class="view" id="v-plans" hidden></main>
+<main class="view" id="v-how" hidden></main>
+<main class="view" id="v-about" hidden></main>
+<main class="view" id="v-build" hidden><div class="wrap ph"><p class="eyebrow">Build your nutrition plan</p><h1>Mulai dari tujuan Anda.</h1><p>Six short steps. Demo only: nothing you enter is sent or stored.</p></div><div class="wrap bpw sec" style="padding-top:24px"><div id="bp"></div></div></main>
+<main class="view" id="v-contact" hidden></main>
+<main class="view" id="v-privacy" hidden></main>
+<main class="view" id="v-terms" hidden></main>
+</div>
+<footer><div class="wrap">
+  <div class="fg">
+    <div><a class="logo" href="#home" aria-label="NUTRIVA, beranda"><svg class="lg" viewBox="0 0 1025.5 132.0" role="img" aria-label="NUTRIVA"><use href="#nvp"/></svg></a><p><i>Nourish Your Potential.</i></p><p style="margin-top:12px;max-width:36ch">Nutrisi personal yang dirancang mengikuti tujuan, preferensi, dan gaya hidup Anda.</p></div>
+    <div><h4>Explore</h4><ul><li><a href="#menu">Our Menu</a></li><li><a href="#plans">Nutrition Plans</a></li><li><a href="#how">How It Works</a></li><li><a href="#about">About NUTRIVA</a></li></ul></div>
+    <div><h4>Menu</h4><ul id="fcat"></ul></div>
+    <div><h4>Get started</h4><ul><li><a href="#build">Build Your Plan</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#privacy">Privacy Policy</a></li><li><a href="#terms">Terms &amp; Conditions</a></li></ul></div>
+  </div>
+  <div class="fine"><span>Demo contact (placeholder): hello@nutriva.example. No real address, phone, or social accounts exist.</span><span>© 2026 NUTRIVA. All Rights Reserved.</span><span><b>Portfolio concept.</b> NUTRIVA adalah konsep brand fiktif untuk portofolio. Layanan, pengantaran, paket, harga, dan nilai nutrisi adalah ilustrasi.</span></div>
+</div></footer>
+<a class="wa" id="wa" href="https://wa.me/6288227228750?text=Halo%2C%20saya%20sudah%20melihat%20website%20NUTRIVA%20dan%20tertarik%20untuk%20berdiskusi%20atau%20sekadar%20bertanya-tanya%20dulu%20soal%20pembuatan%20website.%20Apakah%20Anda%20sedang%20ada%20slot%20untuk%20membuatkan%20website%20untuk%20saya%3F" target="_blank" rel="noopener noreferrer" aria-label="Tertarik, chat via WhatsApp (terbuka di tab baru)"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" transform="translate(0 -1)"/><path d="M8 9.5h8M8 12.5h5"/></svg><span><b>Tertarik, chat via WhatsApp</b><small>Tanya slot pembuatan website</small></span><span class="go" aria-hidden="true">›</span></a>
+<dialog id="dlg" aria-label="Meal details"></dialog>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const IC={goal:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>',plan:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4v2h6V4M9 11h6M9 15h4"/>',cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>',meal:'<path d="M3 12h18a9 9 0 0 1-18 0zM8 8c0-2 2-2 2-4M13 8c0-2 2-2 2-4"/>',leaf:'<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 19l8-8"/>',truck:'<path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',repeat:'<path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/>'};
+const ic=n=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+/* ---------- data (all nutrition values & prices are illustrative) ---------- */
+const M=[
+{id:'chicken',n:'Grilled Chicken Bowl',d:'Dada ayam panggang dengan nasi merah dan brokoli.',ing:['Chicken breast','Brown rice','Broccoli'],k:520,p:42,c:58,f:14,cat:['Performance','Lean'],t:'meat'},
+{id:'salmon',n:'Atlantic Salmon Plate',d:'Salmon dengan ubi panggang dan asparagus.',ing:['Salmon','Sweet potato','Asparagus'],k:580,p:38,c:42,f:26,cat:['Performance','Balance'],t:'sea'},
+{id:'beef',n:'Lean Beef Power Bowl',d:'Daging sapi rendah lemak dengan quinoa dan sayuran pilihan.',ing:['Lean beef','Quinoa','Seasonal vegetables'],k:560,p:40,c:52,f:18,cat:['Performance'],t:'meat'},
+{id:'plant',n:'Plant Protein Bowl',d:'Tahu, edamame, nasi merah, dan kombinasi sayuran.',ing:['Tofu','Edamame','Brown rice','Vegetables'],k:480,p:28,c:56,f:15,cat:['Lean','Balance','Plant-based'],t:'veg'},
+{id:'hchicken',n:'Herb Chicken Plate',d:'Dada ayam berbumbu herba dengan quinoa, brokoli, tomat, dan alpukat.',ing:['Chicken breast','Quinoa','Broccoli','Cherry tomato','Avocado'],k:500,p:38,c:40,f:20,cat:['Lean','Balance'],t:'meat'},
+{id:'savo',n:'Salmon Avocado Bowl',d:'Salmon panggang dengan alpukat, edamame, ubi, dan tomat.',ing:['Salmon','Avocado','Edamame','Sweet potato','Cherry tomato'],k:590,p:36,c:44,f:28,cat:['Performance','Balance'],t:'sea'}];
+const CATS=['All','Performance','Lean','Balance','Plant-based'];
+const GOALS=[['Performance','Build Strength. Fuel Your Growth.','Untuk Anda yang aktif berlatih dan ingin mendukung perkembangan massa otot serta performa fisik. Fokus pada perencanaan asupan energi dan protein yang disesuaikan dengan kebutuhan.','gym',''],
+['Lean','Eat Balanced. Stay Focused.','Untuk Anda yang ingin mengelola berat badan melalui pola makan yang lebih terarah dan memperhatikan asupan kalori.','fork',''],
+['Balance','Feel Good. Live Better.','Untuk Anda yang ingin menjaga keseimbangan nutrisi dan membangun kebiasaan makan yang lebih baik, tanpa pola makan yang rumit.','smoothie','']];
+const FAQ=[['Bagaimana cara kerja NUTRIVA?','Bagikan tujuan, tingkat aktivitas, dan preferensi makanan melalui Build Your Plan. Anda akan mendapat rekomendasi rencana makan, lalu memilih paket langganan dan mengatur jadwal serta lokasi pengantaran sesuai ketentuan layanan.'],
+['Siapa saja yang bisa memesan NUTRIVA?','Siapa pun yang ingin makan lebih terarah dan praktis: gym & fitness enthusiasts, busy professionals, wellness enthusiasts, content creators & public figures, serta individu dengan aktivitas tinggi.'],
+['Apakah saya bisa menyesuaikan menu makanan?','Tentu. Anda dapat menyampaikan preferensi seperti vegetarian, tanpa seafood, atau dairy-free saat menyusun rencana. Untuk alergi makanan, diperlukan konfirmasi langsung dengan tim sebelum layanan diberikan.'],
+['Bagaimana cara menghitung kalori dan kebutuhan protein saya?','Rekomendasi mempertimbangkan profil, tujuan, tingkat aktivitas, dan kebutuhan energi Anda. Di situs demo ini, seluruh angka hanyalah ilustrasi dan bukan saran medis atau profesional.'],
+['Apakah makanan bisa dikirim ke lokasi saya?','Tentu. Pengantaran dapat dikoordinasikan ke apartemen, gym, kantor, atau lokasi kerja selama masih dalam kota dan area layanan. Tim mengirim konfirmasi pengantaran agar paket sampai di lokasi yang tepat.'],
+['Bagaimana jika saya sedang di luar kota atau luar negeri?','Ajukan penyesuaian ke tim NUTRIVA: <b>Temporary Pause</b> untuk menunda paket, <b>Reschedule Your Meals</b> untuk mengatur ulang jadwal, atau <b>Continue Your Remaining Package</b> untuk melanjutkan sisa paket. <i>Penyesuaian mengikuti konfirmasi tim, batas waktu pengajuan, area layanan, dan ketentuan paket.</i>'],
+['Apakah saya bisa memilih jadwal pengantaran?','Bisa. Sampaikan preferensi jadwal agar dapat dikoordinasikan dengan aktivitas harian. Pengaturan akhir mengikuti ketersediaan jadwal dan area layanan.'],
+['Bisakah saya mengubah atau menghentikan langganan?','Anda dapat mengajukan perubahan jadwal atau penundaan sesuai ketentuan paket. Hubungi tim NUTRIVA agar kami membantu menemukan pengaturan yang paling sesuai.']];
+const IDR=n=>'IDR '+new Intl.NumberFormat('id-ID').format(n);
+const PR={Weekly:{days:5,rate:50000},Monthly:{days:20,rate:47500}};
+const cost=(s,f)=>PR[s].days*f*PR[s].rate;
+const mm=id=>M.find(m=>m.id===id);
+/* ---------- section builders ---------- */
+const IMG={chicken:['chicken',1080,815,'chicken-640',640],salmon:['salmon',1080,1335,'salmon-640',640],beef:['beef',1080,1350,'beef-640',640],plant:['plant',1079,1350,'plant-640',640],bag:['bag',1080,607,'bag-640',640],flat:['flat',1080,774,'flat-640',640],man:['man',1080,681,'man-640',640],facts:['facts',464,274],gym:['gym',504,274],fork:['fork',464,328],prep:['prep',504,328],bchicken:['bchicken',492,338],smoothie:['smoothie',460,398],bsalmon:['bsalmon',546,336]};
+const SZ={card:'(max-width:560px) calc((100vw - 48px)*.92), (max-width:900px) calc(50vw - 36px), 360px',slide:'(max-width:900px) calc((100vw - 48px)*.72), 350px',dlg:'(max-width:700px) calc((100vw - 32px)*.85), 380px',band:'(max-width:808px) calc(100vw - 48px), 760px',macro:'(max-width:900px) calc(100vw - 112px), 480px'};
+const ph=(k,alt,eager,r,pos,sz)=>{const[i,w,hh,si,sw]=IMG[k];return `<div class="fr" style="padding-top:${((r||hh/w)*100).toFixed(2)}%"><img src="images/${i}.webp"${si?` srcset="images/${si}.webp ${sw}w, images/${i}.webp ${w}w" sizes="${sz||'100vw'}"`:''} width="${w}" height="${hh}" alt="${E(alt)}" style="object-position:${pos||'50% 50%'}" decoding="async" ${eager?'fetchpriority="high"':'loading="lazy"'}></div>`};
+const MK={chicken:'chicken',salmon:'salmon',beef:'beef',plant:'plant',hchicken:'bchicken',savo:'bsalmon'};
+const OP={chicken:'56% 50%',salmon:'50% 55%',beef:'50% 55%',plant:'50% 55%',hchicken:'50% 50%',savo:'50% 50%'};
+const pic=id=>ph(MK[id],'Foto konsep '+mm(id).n,0,.8,OP[id],SZ.card);
+const band=(k,cap)=>`<figure class="band">${ph(k,cap,0,0,0,SZ.band)}<figcaption>${cap}</figcaption></figure>`;
+const gallery=()=>`<h3 style="margin-top:56px">Dunia visual NUTRIVA</h3><div class="gal">${['prep','bchicken','bsalmon','fork'].map(k=>ph(k,'Foto konsep brand NUTRIVA',0,.6667)).join('')}</div><p class="note">Konsep visual brand fiktif untuk portofolio, bukan produk nyata.</p>`;
+const SL=M.slice(0,4);
+const carousel=()=>`<div class="hero-art" id="cfr" role="group" aria-roledescription="carousel" aria-label="Signature meals" tabindex="0"><div class="cf" id="hcf">${SL.map((m,i)=>`<figure class="cf-s" aria-label="${m.n}, ${i+1} / ${SL.length}">${ph(MK[m.id],'Foto konsep '+m.n,i===0,1,OP[m.id],SZ.slide)}<div class="chip"><div><b>${m.n}</b><small>Concept image · illustrative values</small></div><div><b>${m.k} kcal · ${m.p} g protein</b></div></div></figure>`).join('')}</div></div>`;
+const head=(e,h,p)=>`<div class="head">${e?`<p class="eyebrow">${e}</p>`:''}<h2>${h}</h2>${p?`<p>${p}</p>`:''}</div>`;
+const mealCard=m=>`<article class="card meal">${pic(m.id)}<div class="b"><h3>${m.n}</h3><p>${m.d}</p><div class="nut"><div>${m.k} <span>kcal</span></div><div>${m.p} g <span>protein</span></div></div><button class="btn btn-s" data-open="${m.id}">View details</button></div></article>`;
+const goalCards=()=>`<div class="g3">${GOALS.map(([k,t,d,b,bg])=>`<article class="card goal">${ph(b,'Foto konsep untuk tujuan '+k,0,.8333)}<div class="b"><h3>${k.toUpperCase()}</h3><p class="tag">${t}</p><p>${d}</p><a class="lnk" href="#build" data-goal="${k}">Explore ${k}</a></div></article>`).join('')}</div>`;
+const stepsHtml=()=>`<div class="steps">${[['goal','Ceritakan Tujuan Anda.','Tell us your goal','Bagikan tujuan fitness, tingkat aktivitas, kebutuhan, dan preferensi makanan Anda.'],['plan','Temukan Rencana Nutrisi Anda.','Get your nutrition plan','Dapatkan rekomendasi rencana makan berdasarkan informasi yang Anda berikan.'],['cal','Pilih Paket Langganan.','Choose your subscription','Tentukan paket mingguan atau bulanan sesuai kebutuhan dan rutinitas Anda.'],['meal','Nikmati Makanan Anda.','Enjoy your meals','Hidangan disiapkan dan pengantaran dikoordinasikan sesuai jadwal serta lokasi Anda dalam area layanan.']].map((s,i)=>`<div class="step">${ic(s[0])}<span class="n">Step ${i+1}</span><h3>${s[1]}</h3><p><b>${s[2]}.</b> ${s[3]}</p></div>`).join('')}</div>`;
+const planCards=()=>`<div class="plans">
+<article class="card plan"><h3>Weekly Plan</h3><p><b>5 Days of Better Eating.</b> Untuk Anda yang ingin memulai rutinitas nutrisi lebih terarah.</p><div class="price">${IDR(cost('Weekly',3))} <small>sample price</small></div><ul><li>5 hari paket makanan</li><li>3 hidangan per hari</li><li>Rekomendasi makronutrien personal</li><li>Pengaturan jadwal pengantaran mingguan</li></ul><a class="btn btn-s" href="#build" data-sub="Weekly">Choose Weekly</a></article>
+<article class="card plan rec"><span class="badge">Recommended</span><h3>Monthly Plan</h3><p><b>20 Days of Consistent Nutrition.</b> Untuk rutinitas makan yang lebih konsisten dalam jangka lebih panjang.</p><div class="price">${IDR(cost('Monthly',3))} <small>sample price</small></div><ul><li>20 hari paket makanan</li><li>3 hidangan per hari</li><li>Rekomendasi makronutrien personal</li><li>Prioritas dukungan pelanggan</li><li>Fleksibilitas jadwal sesuai ketentuan layanan</li></ul><a class="btn btn-p" href="#build" data-sub="Monthly">Choose Monthly</a></article></div>
+<p class="note">Konfigurasi paket dan harga (IDR) adalah ilustrasi portofolio, bukan penawaran nyata. Harga, jadwal, dan ketentuan aktual perlu ditetapkan sebelum layanan beroperasi.</p>`;
+const expBlock=()=>`<div class="exp"><div><p class="eyebrow">More than meals. A smarter approach to nutrition.</p><h2>Bukan Sekadar Apa yang Anda Makan. Tetapi Apa yang Tubuh Anda Butuhkan.</h2><p class="lead">Setiap tujuan memiliki kebutuhan nutrisi yang berbeda. NUTRIVA mengusung <b>konsep</b> perencanaan nutrisi yang mempertimbangkan kebutuhan energi, makronutrien, tingkat aktivitas, dan preferensi makanan.</p>
+<ul><li><b>Personalized Calorie Targets</b><span>Rekomendasi target kalori berdasarkan informasi profil.</span></li><li><b>Macronutrient Planning</b><span>Perencanaan protein, karbohidrat, dan lemak.</span></li><li><b>Dietary Preferences</b><span>Penyesuaian berdasarkan preferensi makanan.</span></li><li><b>Nutrition Guidance</b><span>Konsep rekomendasi yang mempertimbangkan kebutuhan nutrisi personal.</span></li></ul></div>
+<div class="macro">${ph('man','Foto konsep: pria menikmati makan siang di dapur modern',0,0,0,SZ.macro)}${ph('facts','Contoh kartu nutrisi ilustratif: 520 kcal, 42 g protein, 58 g karbohidrat, 14 g lemak')}<b style="display:block;margin-top:18px">Sample macro split</b><div class="bar" role="img" aria-label="Sample split: protein 30 percent, carbohydrate 45 percent, fat 25 percent"><i style="flex:30;background:#E7C48F"></i><i style="flex:45;background:#A8B49C"></i><i style="flex:25;background:#718B68"></i></div><div class="legend"><span>■ Protein 30%</span><span>▲ Carbs 45%</span><span>● Fat 25%</span></div><p class="note">Illustrative split for concept purposes. Not a recommendation or professional advice. NUTRIVA is a fictional concept with no registered nutritionists or clinical validation.</p></div></div>`;
+const expCards=()=>`${band('bag','Flexible delivery: tas pengantaran dan wadah makanan NUTRIVA (foto konsep).')}<div class="g4">${[['clock','Your time matters','Lebih sedikit waktu untuk memikirkan persiapan makanan. Lebih banyak waktu untuk aktivitas Anda.'],['user','Nutrition that follows you','Rencana makan yang mempertimbangkan tujuan dan preferensi personal.'],['truck','Flexible delivery','Pengantaran dapat dikoordinasikan ke lokasi aktivitas Anda selama masih dalam area layanan.'],['repeat','Built for consistency','Membangun rutinitas makan yang lebih terarah tanpa mengubah seluruh gaya hidup.']].map(c=>`<div class="card">${ic(c[0])}<h3>${c[1]}</h3><p>${c[2]}</p></div>`).join('')}</div><p class="note">Benefit statements (concept content), not customer reviews.</p>`;
+const faqHtml=()=>`<div class="faq">${FAQ.map((f,i)=>`<h3><button class="q" id="q${i}" aria-expanded="false" aria-controls="a${i}">${f[0]}</button></h3><div class="ans" id="a${i}" role="region" aria-labelledby="q${i}" hidden><p>${f[1]}</p></div>`).join('')}</div>`;
+const finalCta=()=>`<section class="dark final"><div class="wrap"><p class="eyebrow">Your goals deserve a better routine.</p><h2>Jangan Biarkan Jadwal yang Padat Menghalangi Nutrisi yang Lebih Baik.</h2><p class="lead">Mulai dari tujuan Anda. Temukan rencana yang sesuai. Biarkan NUTRIVA membantu membuat semuanya lebih sederhana.</p><div class="row"><a class="btn btn-p" href="#build">Build Your Plan</a></div><p class="note"><i>Nourish Your Potential.</i></p></div></section>`;
+const pageHead=(e,h,p)=>`<div class="wrap ph"><p class="eyebrow">${e}</p><h1>${h}</h1><p>${p}</p></div>`;
+const V={};
+V.home=`<section class="hero"><div class="wrap"><div><p class="eyebrow">Personalized nutrition, designed around you.</p><h1>Tubuh Anda. Tujuan Anda. Nutrisi yang Mengikuti Anda.</h1><p class="lead">Setiap orang punya kebutuhan nutrisi, rutinitas, dan tujuan yang berbeda. NUTRIVA menghadirkan hidangan premium dengan pendekatan nutrisi personal untuk mendukung fitness, wellness, dan aktivitas harian Anda.</p><div class="row"><a class="btn btn-p" href="#build">Build Your Plan</a><a class="btn btn-s" href="#menu">Explore Our Menu</a></div><p class="note"><i>Your body. Your goals. Our nutrition.</i></p></div>
+${carousel()}</div><div class="wrap" style="display:block"><div class="strip"><span>Personalized Plans</span><span>Quality Ingredients</span><span>Flexible Delivery</span><span>Weekly &amp; Monthly</span></div></div></section>
+<section class="alt"><div class="wrap"><div class="intro"><div><p class="eyebrow">Less thinking. Better eating.</p><h2>Makan Lebih Baik Seharusnya Tidak Menjadi Hal yang Rumit.</h2></div><div><p>Menjaga pola makan membutuhkan konsistensi. Namun di tengah pekerjaan dan latihan, menyiapkan makanan setiap hari bukan hal yang mudah.</p><p>NUTRIVA hadir untuk menyederhanakannya: hidangan berkualitas dan rekomendasi nutrisi yang mempertimbangkan kebutuhan personal.</p><p><b>Karena waktu Anda berharga.</b> Nutrisi seharusnya mendukung setiap aktivitas, bukan membatasinya.</p></div></div>
+${band('flat','Quality ingredients: salmon, ayam, brokoli, alpukat, dan quinoa (foto konsep).')}<div class="g3">${[['user','Personalized Nutrition','Rencana makan yang mempertimbangkan tujuan, kebutuhan, dan preferensi Anda.'],['leaf','Quality Ingredients','Pilihan bahan yang diperhatikan kualitas, komposisi, dan keseimbangannya.'],['truck','Flexible Delivery','Pengantaran yang mengikuti lokasi dan aktivitas Anda selama masih dalam area layanan.']].map(c=>`<div class="card">${ic(c[0])}<h3>${c[1]}</h3><p>${c[2]}</p></div>`).join('')}</div></div></section>
+<section><div class="wrap">${head('Your body. Your own journey.','Setiap Tujuan Membutuhkan Pendekatan yang Berbeda.','Tidak ada satu pola makan yang cocok untuk semua orang. Temukan pendekatan nutrisi yang paling sesuai dengan perjalanan Anda.')}${goalCards()}</div></section>
+<section class="alt"><div class="wrap">${head('Good food. Better performance.','Nutrisi yang Baik, Rasa yang Tetap Menyenangkan.','Kombinasi bahan berkualitas, komposisi yang diperhatikan, dan cita rasa yang membuat Anda menantikan waktu makan berikutnya.')}<div class="g4 top">${M.slice(0,4).map(mealCard).join('')}</div><p class="note">Seluruh angka kalori dan protein adalah ilustrasi untuk portofolio. Nilai aktual perlu dihitung dari resep dan komposisi bahan makanan. Foto adalah gambar konsep untuk portofolio, bukan foto produk nyata.</p><div class="cta-c"><a class="btn btn-p" href="#menu">View Full Menu</a></div></div></section>
+<section class="dark"><div class="wrap">${expBlock()}</div></section>
+<section><div class="wrap">${head('Simple by design.','Empat Langkah Menuju Rutinitas Makan yang Lebih Baik.','Prosesnya sederhana agar Anda bisa fokus pada hal-hal yang penting.')}${stepsHtml()}</div></section>
+<section class="alt" id="plans-home"><div class="wrap">${head('Consistency starts with the right plan.','Temukan Paket yang Sesuai dengan Rutinitas Anda.','Pilih paket yang membantu Anda membangun konsistensi tanpa membuat jadwal terasa semakin rumit.')}${planCards()}</div></section>
+<section><div class="wrap">${head('Your routine. Your location. Your nutrition.','Aktivitas Berbeda. Kebutuhan Nutrisi Tetap Terjaga.','Hari ini di kantor, besok di gym, lusa berpindah lokasi. NUTRIVA dirancang fleksibel agar rutinitas makan berjalan beriringan dengan hidup Anda.')}${expCards()}</div></section>
+<section class="alt" id="faq"><div class="wrap">${head('Everything you need to know.','Punya Pertanyaan? Kami Punya Jawabannya.')}${faqHtml()}</div></section>
+${finalCta()}`;
+V.menu=pageHead('Our Menu','Pilih hidangan Anda.','Jelajahi menu per kategori, lalu buka detail untuk melihat bahan dan nilai nutrisi.')+`<div class="wrap" style="padding-bottom:96px"><div class="filters" role="group" aria-label="Filter menu by category">${CATS.map(c=>`<button class="fl" data-cat="${c}" aria-pressed="${c==='All'}">${c}</button>`).join('')}</div><p class="note" style="margin:-12px 0 24px" role="status" id="mcount"></p><div class="g4 top" id="mgrid"></div><p class="note">Nutrition figures (kcal, protein, carbs, fat) are illustrative placeholders for this portfolio concept. Meal images are concept imagery, not photos of real products.</p><div class="cta-c"><a class="btn btn-p" href="#build">Build Your Plan</a></div></div>`;
+V.plans=pageHead('Nutrition Plans','Tiga tujuan. Dua pilihan langganan.','Pilih jalur tujuan, lalu paket mingguan atau bulanan. Personalisasi dimulai dari Build Your Plan.')+`<div class="wrap">${goalCards()}</div><section><div class="wrap">${head('Consistency starts with the right plan.','Weekly atau Monthly.','Setiap paket mencakup rekomendasi makronutrien personal. Harga di bawah adalah contoh fiktif dengan konfigurasi 3 hidangan per hari.')}${planCards()}<div class="g3" style="margin-top:48px"><div class="card"><h3>Bagaimana personalisasi bekerja</h3><p>Anda mengisi tujuan, profil dasar, preferensi makanan, dan frekuensi makan. Hasilnya adalah contoh rekomendasi ilustratif, bukan resep diet atau saran medis.</p></div><div class="card"><h3>Apa yang termasuk</h3><p>Hidangan sesuai paket, rekomendasi makronutrien personal, dan pengaturan jadwal pengantaran sesuai ketentuan layanan.</p></div><div class="card"><h3>Langkah selanjutnya</h3><p>Mulai Build Your Plan, tinjau ringkasan, lalu kirim permintaan konsultasi demo. Tidak ada pembayaran sungguhan.</p><a class="lnk" href="#build">Build Your Plan</a></div></div></div></section>`;
+V.how=pageHead('How It Works','Simple by design.','Kami membuat prosesnya sederhana agar Anda bisa lebih fokus pada hal-hal yang penting.')+`<div class="wrap" style="padding-bottom:72px">${stepsHtml()}<p class="note"><i>Less planning. More living.</i> Konsep layanan fiktif untuk portofolio.</p><div class="cta-c"><a class="btn btn-p" href="#build">Build Your Plan</a> <a class="btn btn-s" href="#faq">Read the FAQ</a></div></div>`+`<section class="dark"><div class="wrap">${expBlock()}</div></section>`;
+V.about=pageHead('About NUTRIVA','Nutrition That Moves With You.','NUTRIVA adalah konsep brand fiktif untuk portofolio: layanan makanan sehat personal yang mengikuti tujuan, aktivitas, dan gaya hidup.')+`<div class="wrap"><div class="g3"><div class="card"><h3>Less thinking. Better eating.</h3><p>Informasi yang jelas, tanpa kerumitan yang tidak perlu.</p></div><div class="card"><h3>Premium, not intimidating.</h3><p>Presisi tanpa terasa klinis. Makanan dan gaya hidup lebih dulu.</p></div><div class="card"><h3>Your lifestyle is flexible.</h3><p>Your nutrition should be too: pengantaran fleksibel dan penyesuaian paket sebagai bagian dari konsep.</p></div></div></div><section><div class="wrap">${head('The NUTRIVA experience','Aktivitas Berbeda. Kebutuhan Nutrisi Tetap Terjaga.')}${expCards()}${gallery()}<p class="note">Tidak ada tim, kredensial, atau sertifikasi nyata yang diklaim di situs ini. Kebijakan operasional (area layanan, biaya, batas penundaan) perlu ditetapkan sebelum peluncuran nyata.</p><div class="cta-c"><a class="btn btn-p" href="#build">Build Your Plan</a></div></div></section>`;
+V.contact=pageHead('Contact','Hubungi NUTRIVA.','Demo form: pesan Anda tidak dikirim ke mana pun.')+`<div class="wrap cgrid" style="padding-bottom:96px"><div id="cf"></div><dl><div><dt>Email (demo placeholder)</dt><dd>hello@nutriva.example</dd></div><div><dt>Service area</dt><dd>Placeholder. To be defined</dd></div><div><dt>Hours</dt><dd>Placeholder. To be defined</dd></div><p class="note">No real address, phone number, or social accounts exist for this fictional brand.</p></dl></div>`;
+V.privacy=pageHead('Legal','Privacy Policy','Placeholder page for a portfolio demo.')+`<div class="wrap legal" style="padding-bottom:96px"><p>NUTRIVA is a fictional concept. This demo has no backend: nothing you type into the plan builder or contact form is transmitted or stored.</p><p>A real service would need a full privacy policy covering data collection, health-related information, retention, and user rights before launch.</p></div>`;
+V.terms=pageHead('Legal','Terms & Conditions','Placeholder page for a portfolio demo.')+`<div class="wrap legal" style="padding-bottom:96px"><p>This site is a design and development portfolio piece. Prices, packages, delivery details, and nutrition values are illustrative and are not offers.</p><p>Nothing here is medical or nutritional advice. A real service would need terms covering subscriptions, pauses, delivery areas, and allergen handling.</p></div>`;
+Object.entries(V).forEach(([k,v])=>{const el=$('#v-'+k);if(k!=='build')el.innerHTML=v});
+$('#fcat').innerHTML=CATS.slice(1).map(c=>`<li><a href="#menu" data-cat="${c}">${c}</a></li>`).join('');
+/* ---------- menu filter + modal ---------- */
+let cat='All';
+function menu(){$$('.fl').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===cat));const L=M.filter(m=>cat==='All'||m.cat.includes(cat));$('#mgrid').innerHTML=L.map(mealCard).join('');$('#mcount').textContent=`Showing ${L.length} meal${L.length>1?'s':''}: ${cat}`;reveal($('#mgrid'))}
+function openMeal(id){const m=mm(id),d=$('#dlg');d.innerHTML=`<div class="dg" style="position:relative">${ph(MK[m.id],'Foto konsep '+m.n,0,0,0,SZ.dlg)}<div class="t"><button class="x" data-close aria-label="Close details">×</button><h2 style="font-size:28px">${m.n}</h2><p>${m.d}</p><p><b>Ingredients:</b> ${m.ing.join(', ')}</p><div class="tbl"><div>${m.k}<span>kcal</span></div><div>${m.p} g<span>protein</span></div><div>${m.c} g<span>carbs</span></div><div>${m.f} g<span>fat</span></div></div><p class="note" style="margin:0">Illustrative values for a portfolio concept. Categories: ${m.cat.join(', ')}.</p><a class="btn btn-p" href="#build" data-close>Build your plan</a></div></div>`;d.showModal()}
+/* ---------- Build Your Plan ---------- */
+const S={step:1,goal:'',name:'',age:'',act:'',eat:'',pref:'',other:'',allergy:'',freq:'',sub:'',done:false,ref:''};
+const STEPS=['Goal','Profile','Food','Meals','Plan','Summary'];
+const opts=(k,list)=>`<div class="opts">${list.map(([v,t,d])=>`<label class="opt"><input type="radio" name="${k}" value="${v}" ${S[k]===v?'checked':''}><b>${t}</b>${d?`<small>${d}</small>`:''}</label>`).join('')}</div>`;
+const sel=(k,l,list)=>`<div class="f"><label for="${k}">${l}</label><select id="${k}" name="${k}"><option value="">Select…</option>${list.map(v=>`<option ${S[k]===v?'selected':''}>${v}</option>`).join('')}</select></div>`;
+const GOALOPT=[['Performance','Build Muscle / Performance','Support training with planned energy and protein.'],['Lean','Weight Management / Lean','Balanced, calorie-aware meals.'],['Balance','Everyday Wellness / Balance','Steady, balanced everyday nutrition.']];
+function allowed(){return M.filter(m=>S.pref==='Vegetarian'?m.t==='veg':S.pref==='No seafood'?m.t!=='sea':true)}
+function picks(){const a=allowed(),x=a.filter(m=>m.cat.includes(S.goal));return [...x,...a.filter(m=>!x.includes(m))].slice(0,3)}
+function check(){const s=S.step;
+ if(s===1&&!S.goal)return'choose a goal to continue.';
+ if(s===2){if(!S.age)return'select an age range.';if(!S.act)return'select an activity level.';if(!S.eat)return'select an eating style.'}
+ if(s===3){if(!S.pref)return'choose a food preference.';if(S.pref==='Other'&&!S.other.trim())return'describe your other preference.'}
+ if(s===4&&!S.freq)return'choose how many meals per day.';
+ if(s===5&&!S.sub)return'choose Weekly or Monthly.';return''}
+function bp(){const el=$('#bp'),s=S.step;
+ if(S.done){el.innerHTML=`<div class="card ok" role="status"><h2 tabindex="-1" id="bh" style="max-width:none">Demo request received.</h2><p style="margin-top:14px">${S.name?`Thank you, ${E(S.name)}. `:''}This is a front-end demo: nothing was sent, stored, or charged. In a real service, the team would confirm your plan and any allergy details with you directly.</p><p class="ref">Demo reference: ${S.ref}</p><button class="btn btn-p" data-act="reset">Start a new plan</button></div>`;return}
+ const p=`<ol class="prog" aria-label="Progress">${STEPS.map((t,i)=>`<li class="${i+1<s?'done':i+1===s?'cur':''}"><button data-go="${i+1}" ${i+1>s?'disabled':''} ${i+1===s?'aria-current="step"':''}>${i+1<s?'✓ ':''}${t}</button></li>`).join('')}</ol><p class="stp">Step ${s} of 6</p>`;
+ let b='';
+ if(s===1)b=`<h2 id="bh" tabindex="-1">What is your goal?</h2>${opts('goal',GOALOPT)}`;
+ if(s===2)b=`<h2 id="bh" tabindex="-1">Tell us about you.</h2><div class="f" style="margin-top:24px"><label for="name">Name <small>(optional, demo only)</small></label><input type="text" id="name" name="name" autocomplete="off" value="${E(S.name)}"></div>${sel('age','Age range',['18–24','25–34','35–44','45–54','55+'])}${sel('act','Activity level',['Light (1–2 sessions a week)','Moderate (3–4 sessions a week)','High (5+ sessions a week)'])}${sel('eat','Eating style',['No preference','Higher protein','Lower carb','Plant-forward'])}<p class="warn">Please do not enter real health data. This is a demo.</p>`;
+ if(s===3)b=`<h2 id="bh" tabindex="-1">Food preferences</h2>${opts('pref',[['No restriction','No restriction'],['No seafood','No seafood'],['Vegetarian','Vegetarian'],['Dairy-free','Dairy-free'],['Other','Other preference']])}<div class="f"><label for="other">Other preference <small>(required if “Other” is selected)</small></label><input type="text" id="other" name="other" value="${E(S.other)}"></div><div class="f"><label for="allergy">Allergies <small>(optional)</small></label><input type="text" id="allergy" name="allergy" value="${E(S.allergy)}"></div><p class="warn"><b>Important:</b> real allergy handling requires direct confirmation with the business. This demo does not process allergy information.</p>`;
+ if(s===4)b=`<h2 id="bh" tabindex="-1">How many meals per day?</h2>${opts('freq',[['1','1 meal per day'],['2','2 meals per day'],['3','3 meals per day','Matches the sample package configuration']])}`;
+ if(s===5)b=`<h2 id="bh" tabindex="-1">Choose your subscription.</h2>${opts('sub',['Weekly','Monthly'].map(k=>[k,`${k} Plan${k==='Monthly'?' (Recommended)':''}`,`${PR[k].days} days · ${S.freq||3} meal${(S.freq||3)>1?'s':''}/day · ${IDR(cost(k,+S.freq||3))} (sample price)`]))}`;
+ if(s===6){const g=GOALOPT.find(x=>x[0]===S.goal),R={Performance:[560,40],Lean:[480,35],Balance:[520,30]}[S.goal],f=+S.freq,row=(l,v,n)=>`<div><dt>${l}</dt><dd>${v}<button data-go="${n}">Edit</button></dd></div>`;
+  b=`<h2 id="bh" tabindex="-1">Your plan summary</h2><dl class="sum">${row('Goal',g[1],1)}${row('Profile',`${S.name?E(S.name)+', ':''}${S.age}, ${S.act.split(' (')[0]}, ${S.eat}`,2)}${row('Food',S.pref==='Other'?E(S.other):S.pref+(S.allergy?` · Allergy noted: ${E(S.allergy)} (needs direct confirmation)`:''),3)}${row('Meals',`${f} per day`,4)}${row('Subscription',`${S.sub} · ${IDR(cost(S.sub,f))} (sample price)`,5)}</dl><div class="rec2"><b>Sample recommendation (illustrative)</b><p>About ${R[0]*f} kcal and ${R[1]*f} g protein across your ${f} meal${f>1?'s':''} per day, using sample meals:</p><ul>${picks().map(m=>`<li>${m.n}</li>`).join('')}</ul><p>Illustrative only. Not a medical prescription or professional advice.</p></div>`}
+ el.innerHTML=`${p}<div class="card">${b}<p class="err" role="alert" id="er" hidden></p><div class="nv">${s>1?'<button class="btn btn-s" data-act="back">Back</button>':'<span></span>'}${s<6?'<button class="btn btn-p" data-act="next">Continue</button>':'<button class="btn btn-p" data-act="submit">Request Consultation (demo)</button>'}</div></div>`}
+function go(n){S.step=n;bp();const h=$('#bh');h&&h.focus({preventScroll:true});window.scrollTo({top:$('#v-build').offsetTop?0:0})}
+$('#bp').addEventListener('input',e=>{if(e.target.name in S)S[e.target.name]=e.target.value;const er=$('#er');er&&(er.hidden=true)});
+/* ---------- contact ---------- */
+function contact(done){$('#cf').innerHTML=done?`<div class="card" role="status"><h2 tabindex="-1" id="ch" style="max-width:none">Message received (demo).</h2><p style="margin-top:12px">Nothing was sent. In a real service, the team would reply by email.</p><button class="btn btn-s" style="margin-top:20px" data-act="creset">Send another</button></div>`:`<form id="cfm" novalidate><div class="f"><label for="cn">Name</label><input type="text" id="cn" autocomplete="name"></div><div class="f"><label for="ce">Email</label><input type="email" id="ce" autocomplete="email"></div><div class="f"><label for="cs">Subject</label><select id="cs"><option value="">Select…</option><option>General question</option><option>Plans & pricing (demo)</option><option>Dietary needs</option><option>Delivery & scheduling</option></select></div><div class="f"><label for="cm">Message</label><textarea id="cm"></textarea></div><p class="err" role="alert" id="ce2" hidden></p><button class="btn btn-p" type="submit">Send message (demo)</button></form>`}
+contact();
+document.addEventListener('submit',e=>{if(e.target.id!=='cfm')return;e.preventDefault();const v=i=>$('#'+i).value.trim(),er=$('#ce2');let m='';if(!v('cn'))m='enter your name.';else if(!/^\S+@\S+\.\S+$/.test(v('ce')))m='enter a valid email address.';else if(!v('cs'))m='select a subject.';else if(v('cm').length<10)m='write a message of at least 10 characters.';
+ if(m){er.textContent=m;er.hidden=false;return}const b=e.target.querySelector('button');b.disabled=true;b.textContent='Sending…';setTimeout(()=>{contact(true);$('#ch').focus()},700)});
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{const t=e.target,c=n=>t.closest(n);let x;
+ if(x=c('[data-goal]')){S.goal=x.dataset.goal;S.done=false;S.step=1}
+ if(x=c('[data-sub]')){S.sub=x.dataset.sub;S.done=false;S.step=1}
+ if(x=c('[data-cat]')){cat=x.dataset.cat;menu()}
+ if(x=c('[data-open]'))openMeal(x.dataset.open);
+ if(c('[data-close]'))$('#dlg').close();
+ if(t===$('#dlg'))$('#dlg').close();
+ if(x=c('.q')){const o=x.getAttribute('aria-expanded')!=='true';x.setAttribute('aria-expanded',o);$('#'+x.getAttribute('aria-controls')).hidden=!o}
+ if(x=c('[data-go]')){go(+x.dataset.go)}
+ if(x=c('[data-act]')){const a=x.dataset.act;
+  if(a==='next'||a==='submit'){const m=check();if(m){const er=$('#er');er.textContent=m;er.hidden=false;return}
+   if(a==='next')go(S.step+1);else{S.ref='DEMO-'+Math.floor(1000+Math.random()*9000);S.done=true;bp();$('#bh').focus()}}
+  if(a==='back')go(S.step-1);
+  if(a==='reset'){Object.assign(S,{step:1,goal:'',name:'',age:'',act:'',eat:'',pref:'',other:'',allergy:'',freq:'',sub:'',done:false});bp();$('#bh').focus()}
+  if(a==='creset'){contact()}}
+ if(c('#mb')){const u=$('#nv'),o=!u.classList.contains('open');u.classList.toggle('open',o);$('#mb').setAttribute('aria-expanded',o);$('#mb').setAttribute('aria-label',o?'Close menu':'Open menu')}
+ else if(c('#nv a')){$('#nv').classList.remove('open');$('#mb').setAttribute('aria-expanded',false)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#nv').classList.contains('open')){$('#nv').classList.remove('open');$('#mb').setAttribute('aria-expanded',false);$('#mb').focus()}});
+addEventListener('scroll',()=>$('#hd').classList.toggle('sc',scrollY>10),{passive:true});
+/* ---------- router (plain #name hashes) ---------- */
+const T={home:'NUTRIVA | Personalized Nutrition & Premium Meal Plans',menu:'Our Menu | NUTRIVA',plans:'Nutrition Plans | NUTRIVA',how:'How It Works | NUTRIVA',about:'About NUTRIVA',build:'Build Your Plan | NUTRIVA',contact:'Contact | NUTRIVA',privacy:'Privacy Policy | NUTRIVA',terms:'Terms & Conditions | NUTRIVA'};
+function route(){let h=decodeURIComponent(location.hash.slice(1))||'home',anchor=null;if(h==='faq'){anchor='faq';h='home'}if(!T[h])h='home';
+ $$('.view').forEach(v=>v.hidden=v.id!=='v-'+h);document.title=T[h];
+ $$('#nv a[href^="#"]').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(h==='menu')menu();if(h==='build'){if(S.step>1&&!S.goal)S.step=1;bp()}
+ if(anchor)requestAnimationFrame(()=>$('#faq').scrollIntoView());else scrollTo(0,0);reqHL();cfFx()}
+/* ---------- scroll effects: cards rise in, headlines light up sentence by sentence ---------- */
+const RV='.card,.step,.band,.gal .fr,.macro,.hero-art';
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -5% 0px'}):null;
+function reveal(root){$$(RV,root||document).forEach(el=>{if(el.classList.contains('rv')||el.closest('#bp,dialog'))return;
+ const sib=[...el.parentElement.children].filter(c=>c.matches(RV));el.style.setProperty('--d',Math.min(sib.indexOf(el),4)*90+'ms');
+ el.classList.add('rv');io?io.observe(el):el.classList.add('in')})}
+const HL=[];let tick=0;
+function splitHL(){$$('main h1,main h2').forEach(el=>{if(el.closest('dialog,#bp')||el.dataset.hl)return;
+ const t=el.textContent.trim().split(/\s+/);el.dataset.hl=1;
+ el.innerHTML=t.map((s,i)=>`<span class="hl" style="--i:${i}">${E(s)}</span>`).join(' ');HL.push(el)})}
+function updHL(){tick=0;const vh=innerHeight,end=scrollY+vh>=document.documentElement.scrollHeight-4;
+ HL.forEach(el=>{if(!el.offsetParent)return;const r=el.getBoundingClientRect();
+  const p=end||r.bottom<0?1:r.top>vh?0:Math.max(0,Math.min(1,(vh*.9-r.top)/(vh*.4)));
+  const s=el.children;for(let i=0;i<s.length;i++)s[i].classList.toggle('lit',p>i/s.length)})}
+const reqHL=()=>{tick||(tick=requestAnimationFrame(updHL))};
+addEventListener('scroll',reqHL,{passive:true});addEventListener('resize',reqHL);
+reveal();splitHL();
+/* ---------- WhatsApp bar: tuck away while typing so it never covers a field ---------- */
+const wa=$('#wa'),isF=el=>el&&el.matches&&el.matches('input,textarea,select');
+document.addEventListener('focusin',e=>{if(isF(e.target))wa.classList.add('hide')});
+document.addEventListener('focusout',()=>setTimeout(()=>{if(!isF(document.activeElement))wa.classList.remove('hide')},120));
+/* ---------- hero carousel: endless loop, transform-driven (no scrolling, no position jumps) ---------- */
+const cf=$('#hcf'),cr=$('#cfr'),cs=$$('.cf-s',cf),N=cs.length;let pos=0,hold=0,hov=false,anim=0,drag=null,x0=0,p0=0,moved=0,lx=0,lt=0,vel=0;
+const cfStep=()=>cf.clientWidth*.38,cfD=i=>((i-pos+N/2)%N+N)%N-N/2;
+function cfFx(){if(!cf.offsetParent)return;const st=cfStep();cs.forEach((s,i)=>{const d=cfD(i),a=Math.abs(d),
+ sc=a<=1?1-.2*a:Math.max(.5,.8-.2*(a-1)),o=a<=1?1-.6*a:Math.max(0,.4*(1.6-a)/.6);
+ s.style.transform=`translate(${(d*st).toFixed(1)}px,-50%) scale(${sc.toFixed(3)})`;s.style.opacity=o.toFixed(3);
+ s.style.filter=a>.02?`blur(${Math.min(1.6,1.6*a).toFixed(2)}px)`:'none';s.style.zIndex=20-Math.round(a*4);s.style.pointerEvents=o<.05?'none':'auto'})}
+function cfTo(t,ms){cancelAnimationFrame(anim);const a0=pos,t0=performance.now(),D=ms||550;
+ const f=now=>{const k=Math.min(1,(now-t0)/D);pos=a0+(t-a0)*(1-Math.pow(1-k,3));cfFx();if(k<1)anim=requestAnimationFrame(f)};anim=requestAnimationFrame(f)}
+cf.addEventListener('pointerdown',e=>{cancelAnimationFrame(anim);hold=Date.now()+8000;drag=e.pointerId;x0=lx=e.clientX;lt=e.timeStamp;p0=pos;moved=0;vel=0;try{cf.setPointerCapture(e.pointerId)}catch(_){}cf.classList.add('drag')});
+cf.addEventListener('pointermove',e=>{if(drag!==e.pointerId)return;const dx=e.clientX-x0,dt=e.timeStamp-lt;moved=Math.max(moved,Math.abs(dx));if(dt>0){vel=(e.clientX-lx)/dt;lx=e.clientX;lt=e.timeStamp}pos=p0-dx/cfStep();cfFx()});
+const cfEnd=e=>{if(drag!==e.pointerId)return;drag=null;cf.classList.remove('drag');const base=Math.round(pos);
+ if(moved<6){const el=document.elementFromPoint(e.clientX,e.clientY),t=el&&el.closest('.cf-s');if(t){const d=cfD(cs.indexOf(t));if(Math.abs(d)>.3)return cfTo(pos+d)}return cfTo(base,300)}
+ cfTo(Math.max(base-1,Math.min(base+1,Math.round(pos-vel*180/cfStep()))))};
+cf.addEventListener('pointerup',cfEnd);cf.addEventListener('pointercancel',cfEnd);
+cr.addEventListener('pointerenter',()=>hov=true);cr.addEventListener('pointerleave',()=>hov=false);
+cr.addEventListener('focusin',()=>hov=true);cr.addEventListener('focusout',()=>hov=false);
+cr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();hold=Date.now()+8000;cfTo(Math.round(pos)+(e.key==='ArrowRight'?1:-1))}});
+addEventListener('resize',cfFx);cfFx();
+setInterval(()=>{const r=cf.getBoundingClientRect();if(hov||drag!==null||Date.now()<hold||document.hidden||!cf.offsetParent||r.bottom<0||r.top>innerHeight||matchMedia('(prefers-reduced-motion:reduce)').matches)return;cfTo(Math.round(pos)+1)},4500);
+addEventListener('hashchange',route);route();requestAnimationFrame(()=>requestAnimationFrame(updHL));
+</script>
+</body>
+</html>
